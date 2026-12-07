@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 B.Tech student specializing in Artificial Intelligence & Machine Learning.<br>👨‍💻 Exploring AI, Machine Learning and Computer Vision.<br>🧠 Practicing Data Structures & Algorithms on LeetCode.<br>🖥️ Building GestureOS – a hand-gesture-based desktop control system.<br>🌱 Currently learning JavaScript, C++, Python and modern development technologies.<br>🎯 Goal: Become a skilled AI engineer and build impactful products.
+🎓 B.Tech student specializing in Artificial Intelligence & Machine Learning.<br>🧠 Practicing Data Structures & Algorithms on LeetCode.<br>🖥️ Building GestureOS – a hand-gesture-based desktop control system.<br>🌱 Currently learning JavaScript, C++, Python and modern development technologies.<br>🎯 Goal: Become a skilled AI engineer and build impactful products.
 
 
 # 💻 Tech Stack:
